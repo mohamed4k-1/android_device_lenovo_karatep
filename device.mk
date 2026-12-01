@@ -43,4 +43,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/keylayout/msm8937-karatep-snd-card_Button_Jack.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/msm8937-karatep-snd-card_Button_Jack.kl
 
+# Overlays
+PRODUCT_PACKAGES += \
+    WifiOverlayKaratep
+
 $(call inherit-product-if-exists, vendor/lenovo/karatep/karatep-vendor.mk)
