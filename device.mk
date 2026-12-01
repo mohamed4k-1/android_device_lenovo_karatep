@@ -22,9 +22,6 @@ $(call inherit-product, device/lenovo/karate-common/karate.mk)
 DEVICE_PACKAGE_OVERLAYS += \
     $(DEVICE_PATH)/overlay
 
-# Properties
--include $(DEVICE_PATH)/vendor_prop.mk
-
 # Audio configuration
 PRODUCT_COPY_FILES += \
     $(DEVICE_PATH)/audio/audio_platform_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_platform_info.xml \
