@@ -25,7 +25,7 @@ TARGET_OTA_ASSERT_DEVICE := K53,karatep
 BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := $(DEVICE_PATH)/bluetooth
 
 # Kernel
-TARGET_KERNEL_CONFIG := karatep_defconfig
+TARGET_KERNEL_CONFIG := karatep-perf_defconfig
 
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
