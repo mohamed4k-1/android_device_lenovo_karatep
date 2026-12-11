@@ -21,9 +21,6 @@ include device/lenovo/karate-common/BoardConfigCommon.mk
 # Assert
 TARGET_OTA_ASSERT_DEVICE := K53,karatep
 
-# Bluetooth
-BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := $(DEVICE_PATH)/bluetooth
-
 # Kernel
 TARGET_KERNEL_CONFIG := karatep-perf_defconfig
 
